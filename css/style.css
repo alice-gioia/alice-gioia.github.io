@@ -95,6 +95,29 @@ h3{font-size: 1.3rem;}
 h4{font-size: 1rem;}
 p{font-size: 0.9rem;}
 
+.fleche{font-family: 'MisterPixelTools';
+font-weight: normal;
+font-style: normal;
+font-size: 3rem;}
+
+.fleche:after{
+content:'÷';}
+.fleche:hover:after{
+content:'Œ';}
+
+
+.oeil:after{font-family: 'MisterPixelTools';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 5rem;
+    content:'89';}
+
+.oeil:hover:after{font-family: 'MisterPixelTools';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 5rem;
+    content:'67';}
+
 ul{
   list-style-type: none;
   padding: 0;

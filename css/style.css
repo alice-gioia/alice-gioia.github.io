@@ -103,7 +103,7 @@ ul{
 }
 
 li{
-  list-style-type: decimal;
+  list-style-type: none;
   font-family: 'Chapman';
   font-size: 1.4rem;
   font-style: normal;
